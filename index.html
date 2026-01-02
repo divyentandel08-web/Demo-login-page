@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Demo Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-box">
+  <h2>Demo Login</h2>
+  <form onsubmit="fakeLogin(event)">
+    <input type="text" placeholder="Username" required>
+    <input type="password" placeholder="Password" required>
+    <button type="submit">Login</button>
+  </form>
+</div>
+
+<script>
+function fakeLogin(e){
+  e.preventDefault();
+  alert("✅ Login Successful (Demo Only)");
+}
+</script>
+
+</body>
+</html>
